@@ -5,8 +5,9 @@ import DiamondMark from '@/components/DiamondMark';
 import { artworks } from '@/lib/artworks';
 
 export default function HomePage() {
-  // Featured trio on the homepage — Hayley leads, then Simon Neil and Anthony Joshua.
-  const featuredSlugs = ['hayley-williams', 'simon-neil', 'anthony-joshua'];
+  // Featured trio on the homepage — Hayley leads, then Brody Dalle and Anthony Joshua.
+  // (Simon Neil is already the hero image above, so we don't double-feature him.)
+  const featuredSlugs = ['hayley-williams', 'brody-dalle', 'anthony-joshua'];
   const featured = featuredSlugs
     .map((slug) => artworks.find((a) => a.slug === slug))
     .filter((a): a is (typeof artworks)[number] => Boolean(a));
