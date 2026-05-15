@@ -120,4 +120,13 @@ export const artworks: Artwork[] = [
     height: 1345,
     alt: 'Oil portrait of two cats, Echoe and Ollie',
   },
+  {
+    slug: 'hayley-williams',
+    title: 'Hayley Williams',
+    medium: 'Oil on Panel',
+    src: '/art/hayley-williams.jpg',
+    width: 1565,
+    height: 1998,
+    alt: 'Oil portrait of Hayley Williams with vivid blue hair on a burnt-orange background',
+  },
 ];

@@ -5,8 +5,12 @@ import DiamondMark from '@/components/DiamondMark';
 import { artworks } from '@/lib/artworks';
 
 export default function HomePage() {
-  const featured = artworks.slice(0, 3);
-  const hero = artworks[0]; // Simon Neil — the pop-punk-energy hero
+  // Featured trio on the homepage — Hayley leads, then Simon Neil and Anthony Joshua.
+  const featuredSlugs = ['hayley-williams', 'simon-neil', 'anthony-joshua'];
+  const featured = featuredSlugs
+    .map((slug) => artworks.find((a) => a.slug === slug))
+    .filter((a): a is (typeof artworks)[number] => Boolean(a));
+  const hero = artworks.find((a) => a.slug === 'simon-neil') ?? artworks[0];
 
   return (
     <>
@@ -61,7 +65,7 @@ export default function HomePage() {
         <div className="border-t border-rule pt-12 grid md:grid-cols-12 gap-10 md:gap-16 items-center">
           <div className="md:col-span-7 order-2 md:order-1">
             <Image
-              src="/art/hayley-williams.jpg"
+              src="/art/hayley-williams-wip.jpg"
               alt="Work-in-progress oil painting of Hayley Williams on the easel"
               width={1500}
               height={1999}

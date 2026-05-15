@@ -30,7 +30,7 @@ export default function Footer() {
             </a>
           </li>
           <li>
-            <a href="mailto:jamie_freyne@hotmail.co.uk" className="link-underline">
+            <a href="mailto:jamie@jamiediamonds.com" className="link-underline">
               Email
             </a>
           </li>
