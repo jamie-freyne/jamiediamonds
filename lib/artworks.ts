@@ -129,4 +129,13 @@ export const artworks: Artwork[] = [
     height: 1998,
     alt: 'Oil portrait of Hayley Williams with vivid blue hair on a burnt-orange background',
   },
+  {
+    slug: 'evie',
+    title: 'Evie',
+    medium: 'Oil on Panel',
+    src: '/art/evie.jpg',
+    width: 1569,
+    height: 1998,
+    alt: 'Oil portrait of Evie',
+  },
 ];
