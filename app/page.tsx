@@ -27,9 +27,9 @@ export default function HomePage() {
               Painting portraits with the volume turned up.
             </h1>
             <p className="mt-8 max-w-prose text-lg text-ink/80 leading-relaxed">
-              I&apos;m Diamonds — a portrait artist raised on pop punk and emo.
-              I paint people and pets with a little more energy and a different
-              point of view.
+              I&apos;m Diamonds — a contemporary portrait artist working in
+              oils. I paint people and pets with bold colour, character and a
+              different point of view.
             </p>
             <div className="mt-10 flex flex-wrap gap-4">
               <Link
@@ -80,19 +80,22 @@ export default function HomePage() {
               In the studio
             </h2>
             <p className="text-ink/80 leading-relaxed max-w-prose mb-4">
-              Every portrait starts the same way — a blank panel, a reference,
-              and hours at the easel. I&apos;m a painter first and a marketer
-              last; what you see on this site is the actual work, in progress
-              and finished, photographed in the room it was made in.
+              Every portrait starts with a blank panel, a reference and an idea
+              of what makes the subject interesting.
+            </p>
+            <p className="text-ink/80 leading-relaxed max-w-prose mb-4">
+              I work in oils, building each painting slowly by hand — looking
+              for expression, character and the small details that make a
+              portrait feel alive.
             </p>
             <p className="text-ink/80 leading-relaxed max-w-prose">
-              I paint the people whose music shaped me — like Hayley Williams
-              here, mid-build — and the people my clients love. The same care
-              goes into every commission, whether the subject is a stadium
-              frontwoman or a family dog.
+              Some paintings are personal work, others are commissions. People,
+              pets, musicians or something completely different — the subject
+              changes, but the aim stays the same: to make something with
+              personality that deserves to live on a wall.
             </p>
             <p className="text-xs tracking-[0.08em] uppercase text-muted mt-6">
-              Hayley Williams · Oil on Panel · Work in progress
+              Hayley Williams · Work in Progress · Oil on Panel
             </p>
           </div>
         </div>
