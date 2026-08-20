@@ -26,9 +26,9 @@ export default function AboutPage() {
       <div className="grid md:grid-cols-12 gap-10 md:gap-16">
         <div className="md:col-span-7 space-y-6 text-lg leading-relaxed text-ink/85 max-w-prose">
           <p>
-            I&apos;m Diamonds — a contemporary portrait artist working in
-            oils. I paint people and pets with bold colour, character and a
-            different point of view.
+            I&apos;m Diamonds — a contemporary portrait artist. I paint
+            people and pets with bold colour, character and a different
+            point of view.
           </p>
           <p>
             My work leans into visible brushwork and the kind of expressions

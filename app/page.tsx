@@ -27,9 +27,9 @@ export default function HomePage() {
               Painting portraits with the volume turned up.
             </h1>
             <p className="mt-8 max-w-prose text-lg text-ink/80 leading-relaxed">
-              I&apos;m Diamonds — a contemporary portrait artist working in
-              oils. I paint people and pets with bold colour, character and a
-              different point of view.
+              I&apos;m Diamonds — a contemporary portrait artist. I paint
+              people and pets with bold colour, character and a different
+              point of view.
             </p>
             <div className="mt-10 flex flex-wrap gap-4">
               <Link
