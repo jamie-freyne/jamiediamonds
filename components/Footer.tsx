@@ -29,11 +29,6 @@ export default function Footer() {
               Instagram
             </a>
           </li>
-          <li>
-            <a href="mailto:jamie@jamiediamonds.com" className="link-underline">
-              Email
-            </a>
-          </li>
         </ul>
       </div>
       <div className="max-w-7xl mx-auto px-6 md:px-10 pb-8 text-xs text-muted">

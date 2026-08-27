@@ -138,4 +138,13 @@ export const artworks: Artwork[] = [
     height: 1998,
     alt: 'Oil portrait of Evie',
   },
+  {
+    slug: 'john-lennon',
+    title: 'John Lennon',
+    medium: 'Oil on Panel',
+    src: '/art/john-lennon.jpg',
+    width: 1587,
+    height: 1998,
+    alt: 'Oil portrait of John Lennon',
+  },
 ];

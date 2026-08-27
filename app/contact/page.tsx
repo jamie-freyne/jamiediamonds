@@ -54,11 +54,7 @@ export default function ContactPage() {
       </h1>
       <p className="text-lg text-ink/80 leading-relaxed max-w-prose mb-6">
         Commissions, collaborations, or just hi — drop a line below and I&apos;ll
-        get back to you. You can also email me at{' '}
-        <a href="mailto:jamie@jamiediamonds.com" className="link-underline">
-          jamie@jamiediamonds.com
-        </a>{' '}
-        or DM on{' '}
+        get back to you. You can also DM on{' '}
         <a
           href="https://instagram.com/jdiamonds_art"
           target="_blank"

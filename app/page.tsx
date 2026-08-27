@@ -11,7 +11,7 @@ export default function HomePage() {
   const featured = featuredSlugs
     .map((slug) => artworks.find((a) => a.slug === slug))
     .filter((a): a is (typeof artworks)[number] => Boolean(a));
-  const hero = artworks.find((a) => a.slug === 'simon-neil') ?? artworks[0];
+  const hero = artworks.find((a) => a.slug === 'john-lennon') ?? artworks[0];
 
   return (
     <>
